@@ -1,18 +1,33 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
+
 title: "Model Averaging for Multi-Omics Breast Cancer Subtype Classification"
+
+abstract: >-
+  R source code implementing SVM-based model averaging for breast cancer
+  PAM50 subtype classification using multi-omics data, including clinical,
+  copy number alteration (CNA), somatic mutation (SNV), and RNA expression
+  features. The software includes repeated five-fold cross-validation,
+  independent external validation from METABRIC to TCGA, SHAP-based and
+  permutation-based feature importance analysis, partial and stratified
+  correlation analysis, and survival visualization.
+
 version: 1.0.0
+date-released: "2026-12-17"
+
 authors:
-  - family-names: Kunying
-    given-names: Zhaoyang
-    affiliation: Beijing Institute of Technology
-    orcid: https://orcid.org/0000-0000-0000-0000   # 有就填，没有先删掉这行
+  - family-names: Zhaoyang
+    given-names: Kunying
+    affiliation: "Beijing Institute of Technology"
+
 keywords:
   - breast cancer
   - multi-omics
   - model averaging
-  - SVM
+  - support vector machine
   - PAM50
   - survival analysis
+
 license: MIT
-repository-code: https://github.com/bai8-25/breast-cancer-model-averaging
+
+repository-code: "https://github.com/bai8-25/breast-cancer-model-averaging"
