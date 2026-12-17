@@ -1,4 +1,5 @@
 ================================================================================
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25330945.svg)](https://doi.org/10.5281/zenodo.25330945)
 Project: Model Averaging for Multi-Omics Breast Cancer Subtype Classification
 Language: R
 ================================================================================
