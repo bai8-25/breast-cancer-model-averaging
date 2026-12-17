@@ -14,7 +14,13 @@ abstract: >-
 
 version: 1.0.0
 date-released: "2026-12-17"
-
+identifiers:
+  - description: "Archived snapshot of version 1.0.0 of this software"
+    type: doi
+    value: 10.5281/zenodo.25330946
+  - description: "Collection of archived snapshots of all versions of this software"
+    type: doi
+    value: 10.5281/zenodo.25330945
 authors:
   - family-names: Zhaoyang
     given-names: Kunying
@@ -31,3 +37,4 @@ keywords:
 license: MIT
 
 repository-code: "https://github.com/bai8-25/breast-cancer-model-averaging"
+doi: 10.5281/zenodo.25330945
