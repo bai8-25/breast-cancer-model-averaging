@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Model Averaging for Multi-Omics Breast Cancer Subtype Classification"
+version: 1.0.0
+authors:
+  - family-names: Kunying
+    given-names: Zhaoyang
+    affiliation: Beijing Institute of Technology
+    orcid: https://orcid.org/0000-0000-0000-0000   # 有就填，没有先删掉这行
+keywords:
+  - breast cancer
+  - multi-omics
+  - model averaging
+  - SVM
+  - PAM50
+  - survival analysis
+license: MIT
+repository-code: https://github.com/bai8-25/breast-cancer-model-averaging
